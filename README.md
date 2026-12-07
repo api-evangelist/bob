@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HiBob is a modern HR platform (known as Bob) offering a REST API for managing employee profiles, onboarding, time off, attendance, payroll integration, goals, documents, workforce planning, and company culture data. The API supports service user authentication and webhooks for event-driven integrations across HR workflows.
+HiBob provides an all‑in‑one human resources platform that helps companies manage employee data, onboarding, time‑off, attendance, payroll integration, goals, documents, workforce planning, and company culture. Its public REST API enables developers to integrate HR workflows, retrieve and update employee records, automate onboarding, manage time‑off requests, and receive webhook notifications for lifecycle events, supporting secure service‑user authentication.
 
 **Areas:** Human Resources · HRIS · Employee Management · Time Off · Attendance · Payroll · Workforce Planning · Onboarding · Goals · OKRs
 
@@ -89,29 +89,69 @@ Everything profiled for HiBob is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HiBob Agentic Access](https://apis.io/agentic-access/bob/bob-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [AttendanceEntry](https://apis.io/schemas/bob/bob-attendance-entry/)
+- [Employee](https://apis.io/schemas/bob/bob-employee/)
+- [Goal](https://apis.io/schemas/bob/bob-goal/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bob Context](https://apis.io/jsonld/bob/bob-context/)
+
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [HiBob Attendance Api Phrasing Overlay](https://apis.io/overlays/bob/bob-attendance-api-phrasing-overlay/)
+- [HiBob Documents Api Phrasing Overlay](https://apis.io/overlays/bob/bob-documents-api-phrasing-overlay/)
+- [HiBob Employee Tables Api Phrasing Overlay](https://apis.io/overlays/bob/bob-employee-tables-api-phrasing-overlay/)
+- [HiBob Goals Api Phrasing Overlay](https://apis.io/overlays/bob/bob-goals-api-phrasing-overlay/)
+- [HiBob Hiring Api Phrasing Overlay](https://apis.io/overlays/bob/bob-hiring-api-phrasing-overlay/)
+- [HiBob Learning Api Phrasing Overlay](https://apis.io/overlays/bob/bob-learning-api-phrasing-overlay/)
+- [HiBob People Api Phrasing Overlay](https://apis.io/overlays/bob/bob-people-api-phrasing-overlay/)
+- [HiBob Projects Api Phrasing Overlay](https://apis.io/overlays/bob/bob-projects-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HiBob API Rules](https://apis.io/rules/bob/bob-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bob Domain Security](https://apis.io/security/bob/bob-domain-security/)
+- [HiBob Authentication](https://apis.io/security/bob/bob-authentication/)
+- [HiBob Domain Security](https://apis.io/security/bob/bob-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bob Plans Pricing](https://apis.io/plans/bob/bob-plans-pricing/)
+- [HiBob Plans Pricing](https://apis.io/plans/bob/bob-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bob Rate Limits](https://apis.io/rate-limits/bob/bob-rate-limits/)
+- [HiBob Rate Limits](https://apis.io/rate-limits/bob/bob-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bob Finops](https://apis.io/finops/bob/bob-finops/)
+- [HiBob Finops](https://apis.io/finops/bob/bob-finops/)
 
 ## Where to find this API
 
@@ -119,13 +159,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.hibob.com/)
 - [Documentation](https://apidocs.hibob.com/docs/getting-started)
+- [Getting started](https://apidocs.hibob.com/marketplace/getting-started/llms.txt)
+- [API reference](https://apidocs.hibob.com/reference)
 - [Pricing](https://www.hibob.com/pricing/)
+- [Support](https://help.hibob.com/hc/en-us/)
+- [Changelog](https://apidocs.hibob.com/changelog)
 - [Blog](https://www.hibob.com/blog/)
+- [Security](https://www.hibob.com/privacy/security/)
+- [Terms of service](https://www.hibob.com/privacy/terms-and-conditions/)
+- [Privacy policy](https://www.hibob.com/privacy/privacy-policy/)
 - [Status](https://status.hibob.io/)
 
 ## API Evangelist rating
 
-**Kin Score 27.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -136,7 +183,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 19.0 |
 | Access clarity | 18.4 |
 
-**Agent readiness 18.0** — agent-aware
+**Agent readiness 19.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,6 +206,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 11.8** — Employment & Payroll
 
