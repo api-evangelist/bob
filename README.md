@@ -89,6 +89,12 @@ Everything profiled for HiBob is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bob Webhooks](https://apis.io/asyncapis/bob/bob-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -172,18 +178,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 31.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 19.0 |
-| Access clarity | 18.4 |
+| Discoverability | 78.6 |
+| Contract quality | 54.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.7** — agent-aware
+**Agent readiness 19.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -208,8 +214,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Employment & Payroll
+**Regulatory alignment 5.9** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bob/](https://apis.io/providers/bob/).
 
